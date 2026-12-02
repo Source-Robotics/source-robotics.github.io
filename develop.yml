@@ -147,9 +147,9 @@ groups:
           Code: https://github.com/Source-Robotics/Source-Robotics-Phantom-Omni
       - name: RAFT teleoperation arm
         icon: material/robot-industrial-outline
-        text: A force-feedback leader arm, a scaled-down PAR6. The hardware files are public; its software is not written yet.
+        text: "A force-feedback leader arm, a scaled-down PAR6 on seven serial servos and an ESP32-POE2: gravity compensation, calibration at the stops and a web UI on the arm. STEP and print files, BOM, assembly manual and software 1.0.0; teleoperation of PAR6 is tested in simulation so far."
         for: [parol6, par6]
-        status: planned
+        status: beta
         links:
           Code: https://github.com/Source-Robotics/RAFT-teleoperation-arm
       - name: SpaceMouse
