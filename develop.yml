@@ -188,12 +188,12 @@ groups:
     items:
       - name: Motor GUI
         icon: material/chart-line
-        text: The browser app that sets up, tunes and plots a driver or a gripper, over CAN or UART. Nothing to install.
+        text: Set up motor drivers, tune them with live plots, run grippers and update firmware from your browser.
         for: [msg, ssg48, stepfoc, spectral]
         status: official
         links:
           App: https://motorgui.com/
-          Docs: https://docs.source-robotics.com/STEPFOC-docs/latest/05-setup/motor-gui/
+          Docs: ../motor-gui/
       - name: Source Robotics Toolbox
         icon: material/toolbox-outline
         text: "Python toolbox for joints driven by the drivers: encoder ticks to joint position and speed through the gear reduction, and sector homing."

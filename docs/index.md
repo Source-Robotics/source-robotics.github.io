@@ -92,6 +92,20 @@ versions and comments under every page. This page is the front door.
 
 </div>
 
+## Software manuals
+
+<div class="grid cards" markdown>
+
+-   :material-chart-line:{ .lg .middle } **Motor GUI**
+
+    ---
+
+    Set up and tune motor drivers, run grippers and update firmware from your browser.
+
+    [:octicons-arrow-right-24: Motor GUI guide](motor-gui/index.md)
+
+</div>
+
 ## Software and integrations
 
 <div class="grid cards" markdown>
