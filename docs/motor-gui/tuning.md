@@ -100,6 +100,20 @@ Use the [STEPFOC tuning guide](https://docs.source-robotics.com/STEPFOC-docs/lat
 </figcaption>
 </figure>
 
+### Settings for firmware 111
+
+These rows appear in **Tuning** on a drive with firmware 111 or newer.
+
+| Row | What it sets | After a restart |
+| --- | --- | --- |
+| **PD, torque ticks/s** | A speed limit for the PD and torque modes. It is not a safety function. | Kept if saved |
+| **Overcurrent mA** | The current that stops the drive with an error. The motor then no longer holds. | Off |
+| **Setpoint run-on ms** | How long a position setpoint keeps moving between two commands, for smoother motion. | Off |
+| **In PD and torque** | Anti-cogging in the PD and torque modes too. | Kept if saved |
+| **Offset 0.1°** | The electrical offset. Change it only for a motor that cannot be calibrated where it is. | Kept if saved |
+
+The [STEPFOC](https://docs.source-robotics.com/STEPFOC-docs/latest/06-operation/motor-gui/#the-settings-of-firmware-111) and [Spectral Micro](https://docs.source-robotics.com/Spectral-BLDC-docs/latest/06-operation/motor-gui/#the-settings-of-firmware-111) manuals explain each one.
+
 ## Record and export telemetry
 
 1. Wait for live data. On UART, [start the stream](#start-the-uart-plots) first.

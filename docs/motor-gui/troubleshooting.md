@@ -19,6 +19,18 @@ description: Fix connection problems, read driver faults and collect a usable Mo
 
 See [Connect your hardware](connect.md#connect-your-hardware) for the controls and default rates.
 
+## Calibration problems
+
+| Symptom | What to check |
+| --- | --- |
+| **Calibrating over CAN needs firmware 111** | [Update the drive](firmware.md) or calibrate over UART. |
+| **Not started** | Read the reason under it. Over CAN the drive starts only when it is idle, has no fault and is outside gripper mode. |
+| **Off in gripper mode** | This section calibrates the motor on its own. To calibrate the jaws, use [Gripper view](grippers.md#connect-and-calibrate-the-jaws). |
+| **Node … is calibrating. Stop it first.** | Wait for the run to end, or click **Stop** in **Calibration**. |
+| **Not calibrated** after a stopped or failed run | Click **Restart the drive** in the result, or power-cycle it, to get the last saved calibration back. Do not save first. |
+
+See [Run calibration](calibration.md#run-calibration) for the steps.
+
 ## Read a drive fault
 
 Over **CAN**, Motor GUI reads the selected drive's fault flags automatically. Over **UART**, click **Pull info** at the top of the drive panel to refresh them. **Health** shows the flags from the last pull.

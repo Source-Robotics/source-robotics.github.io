@@ -16,7 +16,7 @@ Set up STEPFOC and Spectral Micro drives, operate MSG and SSG-48 grippers, and u
 
 -   :material-cog-outline:{ .lg .middle } **[Calibrate a motor](calibration.md)**
 
-    Start with a new board or a used drive, apply the motor preset and calibrate over UART.
+    Start with a new board or a used drive, apply the motor preset and calibrate over CAN or UART.
 
 -   :material-chart-line:{ .lg .middle } **[Control, tune and record](tuning.md)**
 

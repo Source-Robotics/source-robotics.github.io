@@ -1,5 +1,5 @@
 ---
-description: Choose a motor preset and run calibration over UART in Motor GUI.
+description: Choose a motor preset and run calibration over CAN or UART in Motor GUI.
 ---
 
 # Calibrate a motor
@@ -72,37 +72,82 @@ If you already applied a preset over CAN, check its results for rows marked **UA
 
 Locate **STOP** before starting. Its action over UART depends on the detected firmware. See [Before the first move](tuning.md#before-the-first-move).
 
-1. Open **Calibration**.
-2. Choose **Run full calibration** for the normal setup. The console shows each step and the result.
-3. Wait for any encoder table and anti-cogging runs to finish. Their progress appears in the calibration panel on supported firmware.
-4. Click **#Save** if Motor GUI reports that calibration succeeded and still needs saving.
+=== "CAN"
 
-**Run motor only** skips the encoder table and anti-cogging on firmware that supports this option. Use **#Save** to keep a successful motor-only result.
+    Calibration over CAN needs firmware 111 or newer.
 
-<figure class="gui-shot" markdown="1">
-<div class="gui-shot__image" markdown="1">
+    1. Select the motor's node. If the motor is holding or moving, click **Idle** in **Control**.
+    2. Open **Calibration** and click **Run full calibration**.
+    3. Check the node in the warning. This is the motor that will spin. Click **Start full calibration**.
+    4. Follow the steps in the panel for about two minutes. **Stop** ends the run.
+    5. Read the result. After **Calibrated and saved** the motor holds its position. Click **Idle** to release it.
 
-[![UART calibration panel beside the command log after a successful simulated calibration](../assets/motor-gui/calibration-light.webp){ width=928 height=680 loading=lazy decoding=async }](../assets/motor-gui/calibration-light.webp){ .gui-shot__light }
-[![UART calibration panel beside the command log after a successful simulated calibration](../assets/motor-gui/calibration-dark.webp){ width=928 height=680 loading=lazy decoding=async }](../assets/motor-gui/calibration-dark.webp){ .gui-shot__dark }
+    Keep the page open until the run ends. Motor GUI stays on that node and holds back other commands to it.
 
-<span class="gui-shot__mark" style="--x:32%;--y:10.3%" aria-hidden="true">1</span>
-<span class="gui-shot__mark" style="--x:21%;--y:58%" aria-hidden="true">2</span>
-<span class="gui-shot__mark" style="--x:59.5%;--y:5.5%" aria-hidden="true">3</span>
-<span class="gui-shot__mark" style="--x:15.1%;--y:85.7%" aria-hidden="true">4</span>
+    **Run motor only** skips the encoder table, the offset check and anti-cogging. Use **Save config** to keep a successful motor-only result.
 
-</div>
-<figcaption markdown="1">
+    If the result says the drive is not calibrated, click **Restart the drive** to get the last saved calibration back. Saving before the restart would overwrite it.
 
-1. The **result** shows success and whether the drive saved the calibration. This simulated run shows **Done · saved**.
-2. **Run full calibration** starts the complete routine.
-3. The **console** shows the driver's messages and progress.
-4. **#Default** clears the saved setup. Clicking it after a successful calibration would erase that result.
+    <figure class="gui-shot" style="--shot-width:456px" markdown="1">
+    <div class="gui-shot__image" markdown="1">
 
-</figcaption>
-</figure>
+    [![CAN calibration panel showing a simulated run at the encoder table, with a Stop button](../assets/motor-gui/calibration-can-light.webp){ width=456 height=252 loading=lazy decoding=async }](../assets/motor-gui/calibration-can-light.webp){ .gui-shot__light }
+    [![CAN calibration panel showing a simulated run at the encoder table, with a Stop button](../assets/motor-gui/calibration-can-dark.webp){ width=456 height=252 loading=lazy decoding=async }](../assets/motor-gui/calibration-can-dark.webp){ .gui-shot__dark }
+
+    <span class="gui-shot__mark" style="--x:77%;--y:51%" aria-hidden="true">1</span>
+    <span class="gui-shot__mark" style="--x:4.5%;--y:86%" aria-hidden="true">2</span>
+
+    </div>
+    <figcaption markdown="1">
+
+    1. The **current step** of the run. The demo drive is faster than a real one.
+    2. **Stop** ends the run.
+
+    </figcaption>
+    </figure>
+
+=== "UART"
+
+    1. Open **Calibration**.
+    2. Choose **Run full calibration** for the normal setup. The console shows each step and the result.
+    3. Wait for any encoder table and anti-cogging runs to finish. Their progress appears in the calibration panel on supported firmware.
+    4. Click **#Save** if Motor GUI reports that calibration succeeded and still needs saving.
+
+    **Run motor only** skips the encoder table and anti-cogging on firmware that supports this option. Use **#Save** to keep a successful motor-only result.
+
+    <figure class="gui-shot" markdown="1">
+    <div class="gui-shot__image" markdown="1">
+
+    [![UART calibration panel beside the command log after a successful simulated calibration](../assets/motor-gui/calibration-light.webp){ width=928 height=708 loading=lazy decoding=async }](../assets/motor-gui/calibration-light.webp){ .gui-shot__light }
+    [![UART calibration panel beside the command log after a successful simulated calibration](../assets/motor-gui/calibration-dark.webp){ width=928 height=708 loading=lazy decoding=async }](../assets/motor-gui/calibration-dark.webp){ .gui-shot__dark }
+
+    <span class="gui-shot__mark" style="--x:32%;--y:9.8%" aria-hidden="true">1</span>
+    <span class="gui-shot__mark" style="--x:21%;--y:55.5%" aria-hidden="true">2</span>
+    <span class="gui-shot__mark" style="--x:59.5%;--y:5.1%" aria-hidden="true">3</span>
+    <span class="gui-shot__mark" style="--x:15.1%;--y:82.3%" aria-hidden="true">4</span>
+
+    </div>
+    <figcaption markdown="1">
+
+    1. The **result** shows success and whether the drive saved the calibration. This simulated run shows **Done · saved**.
+    2. **Run full calibration** starts the complete routine.
+    3. The **console** shows the driver's messages and progress.
+    4. **#Default** clears the saved setup. Clicking it after a successful calibration would erase that result.
+
+    </figcaption>
+    </figure>
 
 !!! success "Check the result"
 
-    Confirm the drive reports **Calibrated** before you move it. If the run failed, read the first failed step in the log and use the matching driver guide above.
+    Confirm the drive reports **Calibrated** before you move it. If the run failed, read the result in the panel over CAN or the first failed step in the log over UART. Then use the matching driver guide above.
+
+## Check the electrical offset
+
+A wrong electrical offset costs torque. Full calibration on firmware 111 checks it for you. You can also check a calibrated motor on its own over CAN. The motor turns here too, so leave the shaft free.
+
+1. Open **Calibration** and find **Offset check**.
+2. Click **Measure**, check the node and click **Start measuring**.
+3. Read **Offset error**. Up to 2° is good.
+4. If it is more, run **Measure and correct**. Click **Save config** to keep the correction.
 
 Continue to [Control, tune and record](tuning.md) for your first test and live plots.

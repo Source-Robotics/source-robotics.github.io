@@ -14,6 +14,7 @@ Use desktop Chrome or Edge for Web Serial. Read your [product manual](index.md#p
 4. In the demo's **Control** section, choose **Position**. Enter **1000** ticks and click **Send setpoint**.
 5. With **Setpoints** selected, watch the position trace approach the dashed target.
 6. Select **Gripper** to try the simulated SSG-48. Select **Motor** to switch back.
+7. Open **Calibration** to try a run. The simulated one takes about 15 seconds.
 
 If the browser shows a Web Serial notice, select **Use the mock CAN demo**, then click **Connect**.
 
@@ -25,7 +26,7 @@ At power-on, the bootloader listens for updates for about two seconds. Give the 
 
 === "CAN"
 
-    Use CAN for live control and tuning on a bus of drives, or to run a gripper. We recommend the [CANvas USB to CAN adapter](https://source-robotics.com/products/canvas-usb-to-can-adapter).
+    Use CAN for live control and tuning on a bus of drives, or to run a gripper. From firmware 111 you can also calibrate over CAN. We recommend the [CANvas USB to CAN adapter](https://source-robotics.com/products/canvas-usb-to-can-adapter).
 
     1. Plug in your CANvas adapter or a CANable running slcan firmware.
     2. Choose **CAN (slcan)** in Motor GUI.
