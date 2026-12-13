@@ -114,6 +114,21 @@ These rows appear in **Tuning** on a drive with firmware 111 or newer.
 
 The [STEPFOC](https://docs.source-robotics.com/STEPFOC-docs/latest/06-operation/motor-gui/#the-settings-of-firmware-111) and [Spectral Micro](https://docs.source-robotics.com/Spectral-BLDC-docs/latest/06-operation/motor-gui/#the-settings-of-firmware-111) manuals explain each one.
 
+### Settings for firmware 112
+
+These rows appear in **Tuning** on a drive with firmware 112 or newer, from Motor GUI 0.9.0. Both are off (0) by default.
+
+| Row | What it sets | After a restart |
+| --- | --- | --- |
+| **Speed error ticks/s** | A speed limit that stops the drive with a velocity error when the motor stays above it for 1 ms, in any mode except idle. Parameter 103: 0, or 2000 to 2,000,000. | Kept if saved |
+| **Load d current mA/A** | A d current that follows the load: this many mA of d current for every A of q current the drive asks for, on top of the d current setpoint. It helps a motor near its current limit hold steadily. It costs heat under load and none at rest. Parameter 104: 0 to 500. | Kept if saved |
+
+!!! warning "A speed error lets the motor go"
+
+    After a speed error the motor no longer holds. It brakes or coasts as **When idle** says until you click **Clear errors**. Set the threshold above every speed you use, the calibration's runs included. Do not use it where a load would fall when the motor lets go.
+
+On firmware 112 the drive panel and **Tables** over CAN also show whose encoder table is in force: the drive's own, or one written by a host such as the Python library.
+
 ## Record and export telemetry
 
 1. Wait for live data. On UART, [start the stream](#start-the-uart-plots) first.

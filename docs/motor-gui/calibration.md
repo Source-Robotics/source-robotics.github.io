@@ -72,6 +72,8 @@ If you already applied a preset over CAN, check its results for rows marked **UA
 
 Locate **STOP** before starting. Its action over UART depends on the detected firmware. See [Before the first move](tuning.md#before-the-first-move).
 
+On firmware 112, a speed error threshold (**Speed error ticks/s** in [Tuning](tuning.md#settings-for-firmware-112)) also watches the encoder table, the offset check and anti-cogging. A threshold below their speeds stops the motor with a velocity error. Set it to 0 while you calibrate.
+
 === "CAN"
 
     Calibration over CAN needs firmware 111 or newer.

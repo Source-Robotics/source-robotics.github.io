@@ -39,6 +39,8 @@ Over **CAN**, Motor GUI reads the selected drive's fault flags automatically. Ov
 2. Check the power, wiring or device setting the fault points to. See the [product manual](index.md#product-manuals) for the recovery procedure.
 3. Support any held load before using **Clear errors**. Clearing the fault also sets the drive idle. The fault returns if the drive still detects the problem.
 
+On firmware 112, a **Velocity** fault can come from the speed error threshold set in [Tuning](tuning.md#settings-for-firmware-112) (parameter 103). The explanation under the lights then says so. Find out what drove the motor that fast, or raise the threshold above every speed you use, then click **Clear errors**.
+
 === "CAN"
 
     <figure class="gui-shot" style="--shot-width:340px" markdown="1">
