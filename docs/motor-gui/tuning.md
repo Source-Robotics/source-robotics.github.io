@@ -120,7 +120,7 @@ These rows appear in **Tuning** on a drive with firmware 112 or newer, from Moto
 
 | Row | What it sets | After a restart |
 | --- | --- | --- |
-| **Anti-windup** | In the velocity loop: off or on. When on, a motor held at its current limit by a hand or a collision does not build up a push that sends it past its position when it is let go. Motion that never reaches the current limit is unchanged. Position and velocity modes. Parameter 105. | Kept if saved |
+| **Anti-windup** | In the velocity loop: off or on. When on, the loop's integral stops growing while a motor is held at its current limit by a hand or a collision, so it goes less far past its position when it is let go. Motion that never reaches the current limit is unchanged. Position and velocity modes. Parameter 105. | Kept if saved |
 | **Load d current mA/A** | A d current that follows the load: this many mA of d current for every A of q current the drive asks for, on top of the d current setpoint. It helps a motor near its current limit hold steadily. It costs heat under load and none at rest. Parameter 104: 0 to 500. | Kept if saved |
 | **Speed error ticks/s** | A speed limit that stops the drive with a velocity error when the motor stays above it for 1 ms, in any mode except idle. Parameter 103: 0, or 2000 to 2,000,000. | Kept if saved |
 
