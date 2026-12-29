@@ -35,13 +35,14 @@ theme:
         icon: material/weather-sunny
         name: Switch to dark mode
 
-# Each product manual has its own search.
+# The manuals keep their own Material search. The landing site indexes their published sections.
 plugins: []
 
 # What's new: the latest releases and the date each docs site was updated, from the GitHub API at build time.
 hooks:
   - hooks/whats_new.py
   - hooks/develop.py           # the Develop page, from develop.yml
+  - hooks/manual_search.py
 
 markdown_extensions:
   - admonition
@@ -58,10 +59,14 @@ extra_css:
   - stylesheets/fonts.css                                # the self-hosted fonts
   - stylesheets/extra.css
   - stylesheets/develop.css                              # the Develop page
+  - stylesheets/manual-search.css
 
 extra_javascript:
   - javascripts/develop.js                               # the Develop page's product filter
   - javascripts/motor-gui-images.js                      # enlarge annotated screenshots
+  - assets/manual-search/catalog.js
+  - javascripts/search-core.js
+  - javascripts/manual-search.js
 
 extra:
   social:

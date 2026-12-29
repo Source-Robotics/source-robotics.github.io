@@ -1,0 +1,1409 @@
+{
+  "stepfoc": {
+    "version": "112",
+    "commit": "c7e2a5128be85338ab1cb651d846bb77057fc47f",
+    "parameters": [
+      {
+        "id": 1,
+        "symbol": "PARAM_TOOL_ID",
+        "title": "TOOL ID",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 2,
+        "symbol": "PARAM_WD_FALLBACK_TIME",
+        "title": "WD FALLBACK TIME",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 3,
+        "symbol": "PARAM_WD_FALLBACK_CURRENT",
+        "title": "WD FALLBACK CURRENT",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 4,
+        "symbol": "PARAM_WD_FALLBACK_SPEED",
+        "title": "WD FALLBACK SPEED",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 5,
+        "symbol": "PARAM_WD_AFTER_ACTION",
+        "title": "WD AFTER ACTION",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 6,
+        "symbol": "PARAM_WD_TIME",
+        "title": "WD TIME",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 7,
+        "symbol": "PARAM_WD_ACTION",
+        "title": "WD ACTION",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 8,
+        "symbol": "PARAM_KPP",
+        "title": "KPP",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 9,
+        "symbol": "PARAM_KPV",
+        "title": "KPV",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 10,
+        "symbol": "PARAM_KIV",
+        "title": "KIV",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 11,
+        "symbol": "PARAM_KPIQ",
+        "title": "KPIQ",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 12,
+        "symbol": "PARAM_KIIQ",
+        "title": "KIIQ",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 13,
+        "symbol": "PARAM_KP",
+        "title": "KP",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 14,
+        "symbol": "PARAM_KD",
+        "title": "KD",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 15,
+        "symbol": "PARAM_VELOCITY_LIMIT",
+        "title": "VELOCITY LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 16,
+        "symbol": "PARAM_CURRENT_LIMIT",
+        "title": "CURRENT LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 17,
+        "symbol": "PARAM_VOLTAGE_LIMIT",
+        "title": "VOLTAGE LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 18,
+        "symbol": "PARAM_BRAKE_COAST",
+        "title": "BRAKE COAST",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 19,
+        "symbol": "PARAM_HEARTBEAT_MS",
+        "title": "HEARTBEAT MS",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 20,
+        "symbol": "PARAM_KT",
+        "title": "KT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 21,
+        "symbol": "PARAM_SENSE1_OFFSET",
+        "title": "SENSE1 OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 22,
+        "symbol": "PARAM_SENSE2_OFFSET",
+        "title": "SENSE2 OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 23,
+        "symbol": "PARAM_BOARD_PRODUCT",
+        "title": "BOARD PRODUCT",
+        "detail": "Read only · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 24,
+        "symbol": "PARAM_CAPTURE_SOURCE_A",
+        "title": "CAPTURE SOURCE A",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 25,
+        "symbol": "PARAM_CAPTURE_SOURCE_B",
+        "title": "CAPTURE SOURCE B",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 26,
+        "symbol": "PARAM_CAPTURE_SOURCE_C",
+        "title": "CAPTURE SOURCE C",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 27,
+        "symbol": "PARAM_CAPTURE_DIVIDER",
+        "title": "CAPTURE DIVIDER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 28,
+        "symbol": "PARAM_CAPTURE_TRIGGER",
+        "title": "CAPTURE TRIGGER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 29,
+        "symbol": "PARAM_CAPTURE_LEVEL",
+        "title": "CAPTURE LEVEL",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 30,
+        "symbol": "PARAM_CAPTURE_PRETRIGGER",
+        "title": "CAPTURE PRETRIGGER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 31,
+        "symbol": "PARAM_CAPTURE_STATE",
+        "title": "CAPTURE STATE",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 32,
+        "symbol": "PARAM_CAPTURE_COUNT",
+        "title": "CAPTURE COUNT",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 33,
+        "symbol": "PARAM_CAPTURE_TRIGGER_INDEX",
+        "title": "CAPTURE TRIGGER INDEX",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 34,
+        "symbol": "PARAM_HIST_X",
+        "title": "HIST X",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 35,
+        "symbol": "PARAM_HIST_Y",
+        "title": "HIST Y",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 36,
+        "symbol": "PARAM_HIST_SAMPLES",
+        "title": "HIST SAMPLES",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 37,
+        "symbol": "PARAM_COGGING_MODE",
+        "title": "COGGING MODE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 38,
+        "symbol": "PARAM_COGGING_SCALE",
+        "title": "COGGING SCALE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 39,
+        "symbol": "PARAM_CAPTURE_LENGTH",
+        "title": "CAPTURE LENGTH",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 40,
+        "symbol": "PARAM_SENSE1_OFFSET_OFF",
+        "title": "SENSE1 OFFSET OFF",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 41,
+        "symbol": "PARAM_SENSE2_OFFSET_OFF",
+        "title": "SENSE2 OFFSET OFF",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 42,
+        "symbol": "PARAM_SENSE_ZERO_SWITCHING",
+        "title": "SENSE ZERO SWITCHING",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 43,
+        "symbol": "PARAM_COGCAL",
+        "title": "COGCAL",
+        "detail": "Action · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 44,
+        "symbol": "PARAM_COGCAL_SPEED",
+        "title": "COGCAL SPEED",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 45,
+        "symbol": "PARAM_COGCAL_RIPPLE",
+        "title": "COGCAL RIPPLE",
+        "detail": "Read only · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 46,
+        "symbol": "PARAM_SENSE_ZERO_USE_SWITCHING",
+        "title": "SENSE ZERO USE SWITCHING",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 47,
+        "symbol": "PARAM_SENSE1_OFFSET_SW",
+        "title": "SENSE1 OFFSET SW",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 48,
+        "symbol": "PARAM_SENSE2_OFFSET_SW",
+        "title": "SENSE2 OFFSET SW",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 49,
+        "symbol": "PARAM_CURRENT_BANDWIDTH",
+        "title": "CURRENT BANDWIDTH",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 50,
+        "symbol": "PARAM_SPEED_ESTIMATOR",
+        "title": "SPEED ESTIMATOR",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 51,
+        "symbol": "PARAM_SPEED_PLL_BANDWIDTH",
+        "title": "SPEED PLL BANDWIDTH",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 52,
+        "symbol": "PARAM_ENCAL",
+        "title": "ENCAL",
+        "detail": "Action · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 53,
+        "symbol": "PARAM_ENCAL_USE",
+        "title": "ENCAL USE",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 54,
+        "symbol": "PARAM_ENCAL_PP",
+        "title": "ENCAL PP",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 55,
+        "symbol": "PARAM_ENCAL_ONCE",
+        "title": "ENCAL ONCE",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 56,
+        "symbol": "PARAM_AFTER_CAL",
+        "title": "AFTER CAL",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 57,
+        "symbol": "PARAM_ENCAL_OFFSET",
+        "title": "ENCAL OFFSET",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 58,
+        "symbol": "PARAM_ID_SETPOINT",
+        "title": "ID SETPOINT",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 59,
+        "symbol": "PARAM_ZERO_TRIM1",
+        "title": "ZERO TRIM1",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 60,
+        "symbol": "PARAM_ZERO_TRIM2",
+        "title": "ZERO TRIM2",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 61,
+        "symbol": "PARAM_THETA_OFFSET",
+        "title": "THETA OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 62,
+        "symbol": "PARAM_TRIM_H1_BEFORE",
+        "title": "TRIM H1 BEFORE",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 63,
+        "symbol": "PARAM_TRIM_H1_AFTER",
+        "title": "TRIM H1 AFTER",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 64,
+        "symbol": "PARAM_COMM_DELAY_US",
+        "title": "COMM DELAY US",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 65,
+        "symbol": "PARAM_FAST_TRIG",
+        "title": "FAST TRIG",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 66,
+        "symbol": "PARAM_PROFILE_CHECKS",
+        "title": "PROFILE CHECKS",
+        "detail": "Read only · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 67,
+        "symbol": "PARAM_PROFILE_READ",
+        "title": "PROFILE READ",
+        "detail": "Read only · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 68,
+        "symbol": "PARAM_PROFILE_TRANSFORM",
+        "title": "PROFILE TRANSFORM",
+        "detail": "Read only · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 69,
+        "symbol": "PARAM_PROFILE_CONTROL",
+        "title": "PROFILE CONTROL",
+        "detail": "Read only · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 70,
+        "symbol": "PARAM_PROFILE_REST",
+        "title": "PROFILE REST",
+        "detail": "Read only · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 71,
+        "symbol": "PARAM_FAST_READ",
+        "title": "FAST READ",
+        "detail": "Read and write · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 72,
+        "symbol": "PARAM_FAST_PWM",
+        "title": "FAST PWM",
+        "detail": "Read and write · Loop time",
+        "location": "reference/can/parameters/#loop-time"
+      },
+      {
+        "id": 74,
+        "symbol": "PARAM_INPUT_FILTER_HZ",
+        "title": "INPUT FILTER HZ",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 75,
+        "symbol": "PARAM_VEL_INT_DEADBAND",
+        "title": "VEL INT DEADBAND",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 76,
+        "symbol": "PARAM_R_MOHM",
+        "title": "R MOHM",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 77,
+        "symbol": "PARAM_L_UH",
+        "title": "L UH",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 78,
+        "symbol": "PARAM_POLE_PAIRS",
+        "title": "POLE PAIRS",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 79,
+        "symbol": "PARAM_FEATURES",
+        "title": "FEATURES",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 80,
+        "symbol": "PARAM_SOUND_STATE",
+        "title": "SOUND STATE",
+        "detail": "Read only · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 81,
+        "symbol": "PARAM_SOUND_LIMIT_MV",
+        "title": "SOUND LIMIT MV",
+        "detail": "Read and write · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 82,
+        "symbol": "PARAM_SOUND_AXIS",
+        "title": "SOUND AXIS",
+        "detail": "Read and write · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 83,
+        "symbol": "PARAM_STACK_UNUSED",
+        "title": "STACK UNUSED",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 84,
+        "symbol": "PARAM_BUILD_COMMIT",
+        "title": "BUILD COMMIT",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 85,
+        "symbol": "PARAM_BUILD_TIME",
+        "title": "BUILD TIME",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 86,
+        "symbol": "PARAM_BOARD_ID",
+        "title": "BOARD ID",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 87,
+        "symbol": "PARAM_CALIBRATION_ID",
+        "title": "CALIBRATION ID",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 90,
+        "symbol": "PARAM_RSTINT",
+        "title": "RSTINT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 91,
+        "symbol": "PARAM_THERMISTOR",
+        "title": "THERMISTOR",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 92,
+        "symbol": "PARAM_GRIPPER_MODE",
+        "title": "GRIPPER MODE",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 93,
+        "symbol": "PARAM_GRIPPER_STROKE",
+        "title": "GRIPPER STROKE",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 94,
+        "symbol": "PARAM_SETPOINT_FORWARD_MS",
+        "title": "SETPOINT FORWARD MS",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 95,
+        "symbol": "PARAM_COGGING_PD_TORQUE",
+        "title": "COGGING PD TORQUE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 96,
+        "symbol": "PARAM_OVERCURRENT_MA",
+        "title": "OVERCURRENT MA",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 97,
+        "symbol": "PARAM_CALIBRATE",
+        "title": "CALIBRATE",
+        "detail": "Action · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 98,
+        "symbol": "PARAM_OFFSET_CHECK",
+        "title": "OFFSET CHECK",
+        "detail": "Action · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 99,
+        "symbol": "PARAM_OFFSET_FOUND",
+        "title": "OFFSET FOUND",
+        "detail": "Read only · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 100,
+        "symbol": "PARAM_OFFSET_LEFT",
+        "title": "OFFSET LEFT",
+        "detail": "Read only · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 101,
+        "symbol": "PARAM_SPEED_CAP",
+        "title": "SPEED CAP",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 102,
+        "symbol": "PARAM_ENCAL_TAKE",
+        "title": "Encoder table from a host",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table",
+        "python": "PARAM_ENCODER_TABLE_TAKE"
+      },
+      {
+        "id": 103,
+        "symbol": "PARAM_OVERSPEED",
+        "title": "Speed error threshold",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 104,
+        "symbol": "PARAM_ID_FOLLOW",
+        "title": "Load-dependent d current",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 105,
+        "symbol": "PARAM_VEL_ANTI_WINDUP",
+        "title": "Speed loop anti-windup",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      }
+    ]
+  },
+  "spectral": {
+    "version": "112",
+    "commit": "e264f7bea5959992156f3ea54ab2f35411972c45",
+    "parameters": [
+      {
+        "id": 1,
+        "symbol": "PARAM_TOOL_ID",
+        "title": "TOOL ID",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 2,
+        "symbol": "PARAM_WD_FALLBACK_TIME",
+        "title": "WD FALLBACK TIME",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 3,
+        "symbol": "PARAM_WD_FALLBACK_CURRENT",
+        "title": "WD FALLBACK CURRENT",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 4,
+        "symbol": "PARAM_WD_FALLBACK_SPEED",
+        "title": "WD FALLBACK SPEED",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 5,
+        "symbol": "PARAM_WD_AFTER_ACTION",
+        "title": "WD AFTER ACTION",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 6,
+        "symbol": "PARAM_WD_TIME",
+        "title": "WD TIME",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 7,
+        "symbol": "PARAM_WD_ACTION",
+        "title": "WD ACTION",
+        "detail": "Read and write · Watchdog and tool",
+        "location": "reference/can/parameters/#watchdog-and-tool"
+      },
+      {
+        "id": 8,
+        "symbol": "PARAM_KPP",
+        "title": "KPP",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 9,
+        "symbol": "PARAM_KPV",
+        "title": "KPV",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 10,
+        "symbol": "PARAM_KIV",
+        "title": "KIV",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 11,
+        "symbol": "PARAM_KPIQ",
+        "title": "KPIQ",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 12,
+        "symbol": "PARAM_KIIQ",
+        "title": "KIIQ",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 13,
+        "symbol": "PARAM_KP",
+        "title": "KP",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 14,
+        "symbol": "PARAM_KD",
+        "title": "KD",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 15,
+        "symbol": "PARAM_VELOCITY_LIMIT",
+        "title": "VELOCITY LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 16,
+        "symbol": "PARAM_CURRENT_LIMIT",
+        "title": "CURRENT LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 17,
+        "symbol": "PARAM_VOLTAGE_LIMIT",
+        "title": "VOLTAGE LIMIT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 18,
+        "symbol": "PARAM_BRAKE_COAST",
+        "title": "BRAKE COAST",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 19,
+        "symbol": "PARAM_HEARTBEAT_MS",
+        "title": "HEARTBEAT MS",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 20,
+        "symbol": "PARAM_KT",
+        "title": "KT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 21,
+        "symbol": "PARAM_SENSE1_OFFSET",
+        "title": "SENSE1 OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 22,
+        "symbol": "PARAM_SENSE2_OFFSET",
+        "title": "SENSE2 OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 23,
+        "symbol": "PARAM_BOARD_PRODUCT",
+        "title": "BOARD PRODUCT",
+        "detail": "Read only · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 24,
+        "symbol": "PARAM_CAPTURE_SOURCE_A",
+        "title": "CAPTURE SOURCE A",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 25,
+        "symbol": "PARAM_CAPTURE_SOURCE_B",
+        "title": "CAPTURE SOURCE B",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 26,
+        "symbol": "PARAM_CAPTURE_SOURCE_C",
+        "title": "CAPTURE SOURCE C",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 27,
+        "symbol": "PARAM_CAPTURE_DIVIDER",
+        "title": "CAPTURE DIVIDER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 28,
+        "symbol": "PARAM_CAPTURE_TRIGGER",
+        "title": "CAPTURE TRIGGER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 29,
+        "symbol": "PARAM_CAPTURE_LEVEL",
+        "title": "CAPTURE LEVEL",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 30,
+        "symbol": "PARAM_CAPTURE_PRETRIGGER",
+        "title": "CAPTURE PRETRIGGER",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 31,
+        "symbol": "PARAM_CAPTURE_STATE",
+        "title": "CAPTURE STATE",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 32,
+        "symbol": "PARAM_CAPTURE_COUNT",
+        "title": "CAPTURE COUNT",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 33,
+        "symbol": "PARAM_CAPTURE_TRIGGER_INDEX",
+        "title": "CAPTURE TRIGGER INDEX",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 34,
+        "symbol": "PARAM_HIST_X",
+        "title": "HIST X",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 35,
+        "symbol": "PARAM_HIST_Y",
+        "title": "HIST Y",
+        "detail": "Read and write · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 36,
+        "symbol": "PARAM_HIST_SAMPLES",
+        "title": "HIST SAMPLES",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 37,
+        "symbol": "PARAM_COGGING_MODE",
+        "title": "COGGING MODE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 38,
+        "symbol": "PARAM_COGGING_SCALE",
+        "title": "COGGING SCALE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 39,
+        "symbol": "PARAM_CAPTURE_LENGTH",
+        "title": "CAPTURE LENGTH",
+        "detail": "Read only · Capture and histogram",
+        "location": "reference/can/parameters/#capture-and-histogram"
+      },
+      {
+        "id": 40,
+        "symbol": "PARAM_SENSE1_OFFSET_OFF",
+        "title": "SENSE1 OFFSET OFF",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 41,
+        "symbol": "PARAM_SENSE2_OFFSET_OFF",
+        "title": "SENSE2 OFFSET OFF",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 42,
+        "symbol": "PARAM_SENSE_ZERO_SWITCHING",
+        "title": "SENSE ZERO SWITCHING",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 43,
+        "symbol": "PARAM_COGCAL",
+        "title": "COGCAL",
+        "detail": "Action · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 44,
+        "symbol": "PARAM_COGCAL_SPEED",
+        "title": "COGCAL SPEED",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 45,
+        "symbol": "PARAM_COGCAL_RIPPLE",
+        "title": "COGCAL RIPPLE",
+        "detail": "Read only · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 46,
+        "symbol": "PARAM_SENSE_ZERO_USE_SWITCHING",
+        "title": "SENSE ZERO USE SWITCHING",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 47,
+        "symbol": "PARAM_SENSE1_OFFSET_SW",
+        "title": "SENSE1 OFFSET SW",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 48,
+        "symbol": "PARAM_SENSE2_OFFSET_SW",
+        "title": "SENSE2 OFFSET SW",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 49,
+        "symbol": "PARAM_CURRENT_BANDWIDTH",
+        "title": "CURRENT BANDWIDTH",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 50,
+        "symbol": "PARAM_SPEED_ESTIMATOR",
+        "title": "SPEED ESTIMATOR",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 51,
+        "symbol": "PARAM_SPEED_PLL_BANDWIDTH",
+        "title": "SPEED PLL BANDWIDTH",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 52,
+        "symbol": "PARAM_ENCAL",
+        "title": "ENCAL",
+        "detail": "Action · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 53,
+        "symbol": "PARAM_ENCAL_USE",
+        "title": "ENCAL USE",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 54,
+        "symbol": "PARAM_ENCAL_PP",
+        "title": "ENCAL PP",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 55,
+        "symbol": "PARAM_ENCAL_ONCE",
+        "title": "ENCAL ONCE",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 56,
+        "symbol": "PARAM_AFTER_CAL",
+        "title": "AFTER CAL",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 57,
+        "symbol": "PARAM_ENCAL_OFFSET",
+        "title": "ENCAL OFFSET",
+        "detail": "Read only · Encoder table",
+        "location": "reference/can/parameters/#encoder-table"
+      },
+      {
+        "id": 58,
+        "symbol": "PARAM_ID_SETPOINT",
+        "title": "ID SETPOINT",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 59,
+        "symbol": "PARAM_ZERO_TRIM1",
+        "title": "ZERO TRIM1",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 60,
+        "symbol": "PARAM_ZERO_TRIM2",
+        "title": "ZERO TRIM2",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 61,
+        "symbol": "PARAM_THETA_OFFSET",
+        "title": "THETA OFFSET",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 62,
+        "symbol": "PARAM_TRIM_H1_BEFORE",
+        "title": "TRIM H1 BEFORE",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 63,
+        "symbol": "PARAM_TRIM_H1_AFTER",
+        "title": "TRIM H1 AFTER",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 64,
+        "symbol": "PARAM_COMM_DELAY_US",
+        "title": "COMM DELAY US",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 65,
+        "symbol": "PARAM_FAST_TRIG",
+        "title": "FAST TRIG",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 74,
+        "symbol": "PARAM_INPUT_FILTER_HZ",
+        "title": "INPUT FILTER HZ",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 75,
+        "symbol": "PARAM_VEL_INT_DEADBAND",
+        "title": "VEL INT DEADBAND",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 76,
+        "symbol": "PARAM_R_MOHM",
+        "title": "R MOHM",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 77,
+        "symbol": "PARAM_L_UH",
+        "title": "L UH",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 78,
+        "symbol": "PARAM_POLE_PAIRS",
+        "title": "POLE PAIRS",
+        "detail": "Read and write · The motor",
+        "location": "reference/can/parameters/#the-motor"
+      },
+      {
+        "id": 79,
+        "symbol": "PARAM_FEATURES",
+        "title": "FEATURES",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 80,
+        "symbol": "PARAM_SOUND_STATE",
+        "title": "SOUND STATE",
+        "detail": "Read only · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 81,
+        "symbol": "PARAM_SOUND_LIMIT_MV",
+        "title": "SOUND LIMIT MV",
+        "detail": "Read and write · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 82,
+        "symbol": "PARAM_SOUND_AXIS",
+        "title": "SOUND AXIS",
+        "detail": "Read and write · Sound",
+        "location": "reference/can/parameters/#sound"
+      },
+      {
+        "id": 83,
+        "symbol": "PARAM_STACK_UNUSED",
+        "title": "STACK UNUSED",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 84,
+        "symbol": "PARAM_BUILD_COMMIT",
+        "title": "BUILD COMMIT",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 85,
+        "symbol": "PARAM_BUILD_TIME",
+        "title": "BUILD TIME",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 86,
+        "symbol": "PARAM_BOARD_ID",
+        "title": "BOARD ID",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 87,
+        "symbol": "PARAM_CALIBRATION_ID",
+        "title": "CALIBRATION ID",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 88,
+        "symbol": "PARAM_SENSE_SAMPLE_AT",
+        "title": "SENSE SAMPLE AT",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 89,
+        "symbol": "PARAM_SENSE_SAMPLE_SEEN",
+        "title": "SENSE SAMPLE SEEN",
+        "detail": "Read only · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 90,
+        "symbol": "PARAM_RSTINT",
+        "title": "RSTINT",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 91,
+        "symbol": "PARAM_THERMISTOR",
+        "title": "THERMISTOR",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 92,
+        "symbol": "PARAM_GRIPPER_MODE",
+        "title": "GRIPPER MODE",
+        "detail": "Read and write · Gains, limits and settings",
+        "location": "reference/can/parameters/#gains-limits-and-settings"
+      },
+      {
+        "id": 93,
+        "symbol": "PARAM_GRIPPER_STROKE",
+        "title": "GRIPPER STROKE",
+        "detail": "Read only · Status",
+        "location": "reference/can/parameters/#status"
+      },
+      {
+        "id": 94,
+        "symbol": "PARAM_SETPOINT_FORWARD_MS",
+        "title": "SETPOINT FORWARD MS",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 95,
+        "symbol": "PARAM_COGGING_PD_TORQUE",
+        "title": "COGGING PD TORQUE",
+        "detail": "Read and write · Anti-cogging",
+        "location": "reference/can/parameters/#anti-cogging"
+      },
+      {
+        "id": 96,
+        "symbol": "PARAM_OVERCURRENT_MA",
+        "title": "OVERCURRENT MA",
+        "detail": "Read and write · Current sensing and the current loop",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 97,
+        "symbol": "PARAM_CALIBRATE",
+        "title": "CALIBRATE",
+        "detail": "Action · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 98,
+        "symbol": "PARAM_OFFSET_CHECK",
+        "title": "OFFSET CHECK",
+        "detail": "Action · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 99,
+        "symbol": "PARAM_OFFSET_FOUND",
+        "title": "OFFSET FOUND",
+        "detail": "Read only · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 100,
+        "symbol": "PARAM_OFFSET_LEFT",
+        "title": "OFFSET LEFT",
+        "detail": "Read only · Calibration over CAN",
+        "location": "reference/can/parameters/#calibration-over-can"
+      },
+      {
+        "id": 101,
+        "symbol": "PARAM_SPEED_CAP",
+        "title": "SPEED CAP",
+        "detail": "Read and write · Speed estimate and the velocity loop",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 102,
+        "symbol": "PARAM_ENCAL_TAKE",
+        "title": "Encoder table from a host",
+        "detail": "Read and write · Encoder table",
+        "location": "reference/can/parameters/#encoder-table",
+        "python": "PARAM_ENCODER_TABLE_TAKE"
+      },
+      {
+        "id": 103,
+        "symbol": "PARAM_OVERSPEED",
+        "title": "Speed error threshold",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      },
+      {
+        "id": 104,
+        "symbol": "PARAM_ID_FOLLOW",
+        "title": "Load-dependent d current",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#current-sensing-and-the-current-loop"
+      },
+      {
+        "id": 105,
+        "symbol": "PARAM_VEL_ANTI_WINDUP",
+        "title": "Speed loop anti-windup",
+        "detail": "Read and write · Default 0 · Stored by Save",
+        "location": "reference/can/parameters/#speed-estimate-and-the-velocity-loop"
+      }
+    ]
+  }
+}

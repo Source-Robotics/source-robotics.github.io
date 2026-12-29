@@ -33,6 +33,8 @@ _cache: dict[str, object] = {}
 
 
 def api(path: str):
+    if os.environ.get("SR_OFFLINE") == "1":
+        return None
     if path in _cache:
         return _cache[path]
     req = urllib.request.Request(f"https://api.github.com/{path}", headers={"Accept": "application/vnd.github+json",

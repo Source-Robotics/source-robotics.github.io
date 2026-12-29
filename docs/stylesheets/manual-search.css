@@ -1,0 +1,118 @@
+/* Scoped to the landing page. Use the same light/dark palette and local fonts as the manuals. */
+.ms-home {
+  --ms-green: #12663f;
+  --ms-subtle: #4b5957;
+  --ms-rule: #d7dddc;
+  --ms-wash: #f5f8f7;
+  --ms-tint: #e6f5ea;
+}
+[data-md-color-scheme="slate"] .ms-home {
+  --ms-green: #80e6af;
+  --ms-subtle: #b6c1cc;
+  --ms-rule: #414854;
+  --ms-wash: #282e39;
+  --ms-tint: #203b35;
+}
+.md-typeset.ms-home > h1 {
+  font-size: clamp(1.35rem, 3.4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -.035em;
+  color: var(--md-default-fg-color);
+  margin: .25em 0;
+}
+.ms-home > h1 + p { color: var(--ms-subtle); margin: .4rem 0 1.2rem; }
+.ms-home > h2 { font-size: 1.24rem; font-weight: 700; }
+#manual-search { scroll-margin-top: 6rem; margin-bottom: 1.3rem; }
+#manual-search[hidden], #manual-search [hidden], #manual-search.ms-active ~ * { display: none; }
+#manual-search svg, .ms-header svg {
+  flex: none; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round;
+  stroke-linejoin: round; width: 1.18em; height: 1.18em;
+}
+.ms-header {
+  display: inline-flex; gap: .3rem; align-items: center; padding: .3rem .6rem;
+  font-size: .71rem; border: 1px solid #ffffff50; border-radius: .3rem; white-space: nowrap;
+}
+.ms-header:hover { background: #ffffff19; }
+.ms-bar {
+  display: flex; align-items: center; gap: .6rem; border: 1px solid var(--ms-rule);
+  background: var(--ms-wash); border-radius: .52rem; padding: 0 .85rem;
+  color: var(--ms-green); font-size: 1.08rem;
+}
+.ms-bar:focus-within { border-color: var(--ms-green); box-shadow: 0 0 0 3px var(--ms-tint); }
+.ms-input {
+  appearance: none; display: block; flex: 1; background: transparent; padding: 0; border: 0; border-radius: 0;
+  height: 2.9rem; width: 0; min-width: 0; color: var(--md-default-fg-color); font: inherit; font-size: .92rem;
+}
+.ms-input::placeholder { color: var(--ms-subtle); opacity: 1; }
+#manual-search .ms-input:focus { outline: none; }
+.ms-input::-webkit-search-cancel-button { display: none; }
+#manual-search .ms-key {
+  padding: .14rem .34rem; background: var(--md-default-bg-color); box-shadow: none;
+  border: 1px solid var(--ms-rule); color: var(--ms-subtle); font: .6rem/1.5 var(--md-code-font),monospace;
+}
+.ms-clear { display: flex; padding: .3rem; margin-right: -.3rem; color: var(--ms-subtle); }
+#manual-search button, .ms-archive select { cursor: pointer; font-family: inherit; }
+#manual-search :is(a,button,select):focus-visible { outline: 2px solid var(--ms-green); outline-offset: 2px; }
+.ms-tools, .ms-products, .ms-starter, .ms-archive, .ms-links, .ms-info, .ms-links a {
+  display: flex; align-items: center; flex-wrap: wrap;
+}
+.ms-tools { margin-top: .75rem; justify-content: space-between; gap: .65rem; }
+.ms-products { gap: .32rem; }
+.ms-filter {
+  padding: .3rem .64rem; font-size: .71rem; line-height: 1.55; color: var(--ms-subtle);
+  border-radius: .34rem; border: 1px solid var(--ms-rule);
+}
+.ms-filter:hover, .ms-more:hover { color: var(--ms-green); border-color: var(--ms-green); }
+.ms-filter[aria-pressed=true] {
+  background: var(--ms-green); border-color: var(--ms-green); color: var(--md-default-bg-color);
+}
+.ms-archive { gap: .3rem; font-size: .72rem; color: var(--ms-subtle); }
+.ms-archive select {
+  font: inherit; color: var(--md-default-fg-color);
+  padding: .22rem .2rem; background: var(--md-default-bg-color); border: none;
+}
+.ms-starter { margin-top: .63rem; font-size: .71rem; color: var(--ms-subtle); gap: .21rem .7rem; }
+.ms-sample, #manual-search .ms-links a { color: var(--ms-green); padding: .1rem 0; }
+.ms-sample:hover, .ms-links a:hover { text-decoration: underline; }
+.ms-results { margin-top: 1rem; }
+.ms-status { color: var(--ms-subtle); padding: .35rem 0 .65rem; font-size: .72rem; }
+.ms-status button { margin-left: .5em; }
+#manual-search .ms-hit {
+  display: block; position: relative; border-top: 1px solid var(--ms-rule); padding: .92rem 2rem .92rem 0;
+  color: var(--md-default-fg-color); overflow-wrap: anywhere;
+}
+.ms-info { font-size: .67rem; line-height: 1.35; color: var(--ms-subtle); gap: .4rem; }
+.ms-info strong { color: var(--ms-green); font-weight: 700; }
+.ms-version { font: .59rem/1.45 var(--md-code-font), monospace; background: var(--ms-wash); padding: .05rem .27rem; border-radius: .15rem; }
+.ms-old { color: var(--md-default-fg-color); border: 1px solid #cb8a37; }
+.ms-parent { border-left: 1px solid var(--ms-rule); padding-left: .46rem; }
+.ms-title { font-size: .96rem; font-weight: 700; margin: .19rem 0 .1rem; letter-spacing: -.012em; }
+.ms-copy { font-size: .76rem; color: var(--ms-subtle); max-width: 93ch; }
+.ms-copy:empty { display: none; }
+#manual-search mark { border-radius: .1rem; background: var(--ms-tint); color: var(--ms-green); }
+.ms-hit > svg { position: absolute; top: 1.15rem; right: .35rem; color: var(--ms-subtle); }
+.ms-hit:hover .ms-title, .ms-hit:hover > svg { color: var(--ms-green); }
+.ms-more {
+  display: block; border: 1px solid var(--ms-rule); border-radius: .3rem;
+  margin: .6rem auto 1rem; padding: .4rem 1rem; font-size: .72rem;
+}
+.ms-answer { padding: .92rem 1rem; background: var(--ms-tint); border-radius: .48rem; margin-bottom: .85rem; }
+#manual-search .ms-answer code { background: transparent; font-size: .65rem; color: var(--ms-subtle); }
+.ms-links { gap: .37rem 1rem; margin-top: .4rem; font-size: .71rem; font-weight: 700; }
+.ms-links a { gap: .24rem; }
+@media (max-width: 720px) {
+  .ms-home > h1 + p { font-size: .76rem; line-height: 1.45; }
+  .ms-bar { padding: 0 .6rem; gap: .45rem; }
+  .ms-input { height: 2.5rem; font-size: .82rem; }
+  #manual-search .ms-key { display: none; }
+  .ms-filter { font-size: .68rem; padding: .32rem .48rem; }
+  .ms-header { padding: .42rem; margin-right: .4rem; font-size: 0; }
+  .ms-header svg { width: .96rem; height: .96rem; }
+  .ms-starter { gap: .1rem .5rem; }
+  .ms-parent { border: none; padding: 0; }
+  .ms-title { font-size: .86rem; }
+  #manual-search .ms-hit { padding-right: 1.15rem; }
+  .ms-hit > svg { right: 0; }
+  .ms-answer { padding: .8rem; }
+}
+@media print { #manual-search, .ms-header { display: none; } }

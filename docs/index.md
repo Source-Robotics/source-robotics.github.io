@@ -6,9 +6,9 @@ hide:
 
 # Source Robotics documentation
 
-Manuals and guides for the open-source robot arms, grippers and motor controllers by
-[Source Robotics](https://source-robotics.com). Each product has its own site, with its own search, its own
-versions and comments under every page. This page is the front door.
+Find setup instructions, commands and troubleshooting guides for our robots, grippers and motor controllers.
+
+<div id="manual-search" hidden></div>
 
 ## Robot arms
 
