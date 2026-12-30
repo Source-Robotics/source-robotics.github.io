@@ -102,6 +102,6 @@ nav:
           - motor-gui/grippers.md
           - motor-gui/firmware.md
           - motor-gui/troubleshooting.md
+  - Develop: develop.md
   - Downloads: downloads.md
   - Compatibility: compatibility.md
-  - Develop: develop.md
