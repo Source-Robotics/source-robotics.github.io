@@ -7,9 +7,10 @@ around the products.
 
 ## Search across manuals
 
-The home page searches PAROL6, MSG, SSG-48, STEPFOC, Spectral Micro and Motor GUI. Press `Ctrl+K` or
-`Cmd+K`. Each result links to the matching section in a specific release. Choose a product to select an older
-version. The search is performed in the browser. The URL carries `q`, `product` and `version` for sharing.
+Use the search button in the top bar or press `Ctrl+K` or `Cmd+K` to search PAROL6, MSG, SSG-48, STEPFOC,
+Spectral Micro and Motor GUI. Press `Esc` to return to the page. Each result links to the matching section in
+a specific release. Choose a product to select an older version. Search runs in the browser.
+The URL carries `q`, `product` and `version` for sharing.
 Try `/?q=Send_Limits` or `/?product=stepfoc&version=111&q=calibration`.
 
 `hooks/manual_search.py` uses an explicit list of public manuals. For each, it reads `versions.json`, follows

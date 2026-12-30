@@ -2,10 +2,10 @@
 (function () {
   "use strict";
   const manuals = window.srManuals, engine = window.srSearch;
-  if (!manuals || !engine) return;
+  const header = document.querySelector(".md-header__inner");
+  if (!header || !manuals || !engine) return;
   const root = new URL("../", document.currentScript.src);
   const home = new URL(root.protocol === "file:" ? "index.html" : "./", root);
-  const host = document.getElementById("manual-search");
   const paths = {
     search: "M20.5 20.5 16 16M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0",
     book: "M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14",
@@ -38,39 +38,37 @@
     return e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey &&
       !e.target.closest("input,textarea,select,[contenteditable]");
   }
-  if (!host) {
-    const link = el("a", "ms-header", "All manuals");
-    link.href = home + "#manual-search";
-    link.setAttribute("aria-label", "Search all manuals");
-    link.prepend(icon("search"));
-    const header = document.querySelector(".md-header__inner");
-    if (header) header.insertBefore(link, header.querySelector(".md-header__source"));
-    document.addEventListener("keydown", e => {
-      if (shortcut(e) && !document.querySelector("dialog[open]")) {
-        e.preventDefault();
-        location.href = link.href;
-      }
-    });
-    return;
-  }
-
-  host.closest("article").classList.add("ms-home");
+  // Use one header control on the homepage, Develop and the Motor GUI guide.
+  const dialog = el("dialog", "ms-dialog");
+  dialog.setAttribute("aria-label", "Search all manuals");
+  const host = el("div");
+  host.id = "manual-search";
   host.setAttribute("role", "search");
   host.setAttribute("aria-label", "All manuals");
+  const trigger = button("ms-header", "", openSearch);
+  trigger.setAttribute("aria-label", "Search all manuals");
+  trigger.setAttribute("aria-keyshortcuts", "Control+k Meta+k");
+  trigger.setAttribute("aria-haspopup", "dialog");
+  trigger.title = "Search all manuals";
+  const hint = el("kbd", "ms-key", /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K");
+  trigger.append(icon("search"), el("span", "", "Search all manuals"), hint);
+  header.insertBefore(trigger, header.querySelector(".md-header__source"));
+
   const input = el("input", "ms-input");
   input.type = "search";
   input.maxLength = 100;
   input.placeholder = "Search all manuals";
   input.setAttribute("aria-label", "Search all manuals");
-  input.setAttribute("aria-keyshortcuts", "Control+k Meta+k");
+  input.autofocus = true;
   input.autocomplete = "off";
   input.spellcheck = false;
   const bar = el("div", "ms-bar");
-  const clear = button("ms-clear", "", () => reset(true));
+  const clear = button("ms-clear", "Clear", () => reset(true));
   clear.setAttribute("aria-label", "Clear search");
-  clear.append(icon("close"));
-  const hint = el("kbd", "ms-key", /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘ K" : "Ctrl K");
-  bar.append(icon("search"), input, hint, clear);
+  const close = button("ms-close", "", () => dialog.close());
+  close.setAttribute("aria-label", "Close search");
+  close.append(icon("close"));
+  bar.append(icon("search"), input, clear, close);
   const tools = el("div", "ms-tools"), products = el("div", "ms-products");
   products.setAttribute("role", "group");
   products.setAttribute("aria-label", "Filter by product");
@@ -95,8 +93,11 @@
   const more = button("ms-more", "Show more matches", () => renderNext(true));
   const results = el("div", "ms-results");
   results.append(status, facts, list, more);
-  host.append(bar, tools, starter, results);
-  host.hidden = false;
+  const body = el("div", "ms-body");
+  body.append(tools, starter, results);
+  host.append(bar, body);
+  dialog.append(host);
+  document.body.append(dialog);
 
   const cache = new Map(), filterButtons = new Map();
   const pageSize = 10;
@@ -116,9 +117,10 @@
     selection = active ? active.packs[versions.selectedIndex] : null;
   }
   for (const product of [null, ...manuals]) {
-    const b = button("ms-filter", product ? product.title : "All products", () => {
+    const b = button("ms-filter", product ? product.title : "All products", event => {
       setProduct(product);
       request();
+      if (event.detail && !input.value) input.focus({preventScroll: true});
     });
     filterButtons.set(product, b);
     products.append(b);
@@ -133,6 +135,22 @@
     request();
     if (focus) input.focus();
   }
+
+  function openSearch() {
+    if (!dialog.open) {
+      if (document.querySelector("dialog[open]")) return;
+      dialog.showModal();
+      request();
+    }
+    input.focus({preventScroll: true});
+    input.select();
+  }
+  dialog.addEventListener("click", e => {
+    if (e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener("close", () => {
+    if (!dialog.open) reset(false);
+  });
 
   function load(product, pack) {
     const file = pack.file;
@@ -244,16 +262,16 @@
     clearTimeout(timer);
     const searching = !!query;
     clear.hidden = !searching && !active;
-    hint.hidden = !clear.hidden;
     starter.hidden = searching || !!active;
     results.hidden = !searching;
-    host.classList.toggle("ms-active", searching);
+    body.scrollTop = 0;
     const url = new URL(location.href);
+    if (!dialog.open && url.hash === "#manual-search") url.hash = "";
     for (const [k,v] of [["q",query], ["product",active?.key],
       ["version",active && selection !== active.packs[0] && selection.version]]) {
       if (v) url.searchParams.set(k, v); else url.searchParams.delete(k);
     }
-    try { history.replaceState(null, "", url); } catch (_) { /* file preview in a restricted browser */ }
+    try { history.replaceState(history.state, "", url); } catch (_) { /* restricted file preview */ }
     list.replaceChildren();
     facts.replaceChildren();
     more.hidden = true;
@@ -284,14 +302,14 @@
 
   input.addEventListener("input", () => request(true));
   document.addEventListener("keydown", e => {
+    if (e.isComposing) return;
     if (shortcut(e)) {
       e.preventDefault();
-      input.focus();
-      input.select();
-    } else if (e.key === "Escape" && host.contains(e.target)) {
+      openSearch();
+    } else if (e.key === "Escape" && dialog.open) {
       e.preventDefault();
-      if (input.value || active) reset(true); else input.blur();
-    } else if (e.target === input && e.key === "Enter" && !e.isComposing) {
+      dialog.close();
+    } else if (e.target === input && e.key === "Enter") {
       (facts.querySelector("a") || list.firstElementChild)?.click();
     } else if (host.contains(e.target) && (e.key === "ArrowDown" || e.key === "ArrowUp") &&
                (e.target === input || e.target.closest(".ms-hit, .ms-links a"))) {
@@ -303,6 +321,8 @@
   });
   setProduct(manuals.find(p => p.key === asked.get("product")) || null, asked.get("version"));
   input.value = (asked.get("q") || "").slice(0, input.maxLength);
-  request();
-  if (location.hash === "#manual-search" || input.value) input.focus({preventScroll: true});
+  if (location.hash === "#manual-search" || input.value || active) openSearch();
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#manual-search") openSearch();
+  });
 })();

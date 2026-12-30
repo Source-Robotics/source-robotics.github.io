@@ -8,8 +8,6 @@ hide:
 
 Find setup instructions, commands and troubleshooting guides for our robots, grippers and motor controllers.
 
-<div id="manual-search" hidden></div>
-
 ## Robot arms
 
 <div class="grid cards products" markdown>
