@@ -5,6 +5,27 @@ each linking to that product's own documentation site, the latest releases of th
 Its second page, [Develop](https://docs.source-robotics.com/develop/), lists the software, integrations and tools
 around the products.
 
+## Downloads and compatibility
+
+[Downloads](https://docs.source-robotics.com/downloads/) and
+[Compatibility](https://docs.source-robotics.com/compatibility/) share one catalog. A link such as
+`/compatibility/?for=stepfoc&fw=112&py=1.23&gui=0.8.0&boot=yes` preserves a configuration.
+`hooks/release_catalog.py` reads only the five public manuals' `versions.yml` and `compatibility.yml`.
+It writes `assets/releases.json` and embeds the same data in both pages so file previews work.
+
+The published build checks the latest manual aliases and verifies each driver's binary against its
+release manifest and CAN source commit. A mismatch fails the build before deployment. The daily rebuild
+picks up new documented versions. Direct downloads start at V109. The full tables and release histories
+cover older versions. Local builds use sibling manuals and link to release pages unless building in
+`SR_SEARCH=published` mode.
+
+For a release, update the manual pins and table dates together. Keep the explicit software ranges in each
+row. Add to `LIMITED` only when a specific older version has documented partial support. Confirm the
+gripper's hardware evidence separately. The checker reports documented support, never a physical test
+inferred from a firmware tag.
+
+Run `python -m unittest discover -s tests` and `node --test tests/search.test.cjs tests/compatibility.test.cjs`.
+
 ## Search across manuals
 
 Use the search button in the top bar or press `Ctrl+K` or `Cmd+K` to search PAROL6, MSG, SSG-48, STEPFOC,

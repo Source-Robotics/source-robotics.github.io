@@ -43,6 +43,7 @@ hooks:
   - hooks/whats_new.py
   - hooks/develop.py           # the Develop page, from develop.yml
   - hooks/manual_search.py
+  - hooks/release_catalog.py
 
 markdown_extensions:
   - admonition
@@ -60,6 +61,7 @@ extra_css:
   - stylesheets/extra.css
   - stylesheets/develop.css                              # the Develop page
   - stylesheets/manual-search.css
+  - stylesheets/releases.css
 
 extra_javascript:
   - javascripts/develop.js                               # the Develop page's product filter
@@ -67,6 +69,8 @@ extra_javascript:
   - assets/manual-search/catalog.js
   - javascripts/search-core.js
   - javascripts/manual-search.js
+  - javascripts/compatibility.js
+  - javascripts/releases.js
 
 extra:
   social:
@@ -98,4 +102,6 @@ nav:
           - motor-gui/grippers.md
           - motor-gui/firmware.md
           - motor-gui/troubleshooting.md
+  - Downloads: downloads.md
+  - Compatibility: compatibility.md
   - Develop: develop.md
