@@ -41,8 +41,7 @@
   // Use one header control on the homepage, Develop and the Motor GUI guide.
   const dialog = el("dialog", "ms-dialog");
   dialog.setAttribute("aria-label", "Search all manuals");
-  const host = el("div");
-  host.id = "manual-search";
+  const host = el("div", "ms-panel");
   host.setAttribute("role", "search");
   host.setAttribute("aria-label", "All manuals");
   const trigger = button("ms-header", "", openSearch);
@@ -55,6 +54,8 @@
   header.insertBefore(trigger, header.querySelector(".md-header__source"));
 
   const input = el("input", "ms-input");
+  // Point incoming #manual-search links at the field so fragment navigation keeps focus.
+  input.id = "manual-search";
   input.type = "search";
   input.maxLength = 100;
   input.placeholder = "Search all manuals";

@@ -23,8 +23,8 @@
 .md-typeset:has(> .products) > h1 + p { color: var(--ms-subtle); margin: .4rem 0; }
 .md-typeset:has(> .products) > h2 { font-size: 1.24rem; font-weight: 700; }
 .md-typeset:has(> .products) > h1 + p + h2 { margin-top: 1.35rem; }
-#manual-search [hidden] { display: none; }
-#manual-search svg, .ms-header svg {
+.ms-panel [hidden] { display: none; }
+.ms-panel svg, .ms-header svg {
   flex: none; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round;
   stroke-linejoin: round; width: 1.18em; height: 1.18em;
 }
@@ -52,7 +52,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   box-shadow: 0 1rem 3rem #0004; overflow: hidden; text-align: left;
 }
 .ms-dialog::backdrop { background: rgb(8 12 18 / 56%); }
-#manual-search {
+.ms-panel {
   display: flex; flex-direction: column; font-size: .8rem; line-height: 1.45;
   max-height: 82vh; max-height: 82dvh;
 }
@@ -70,7 +70,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   height: 2.65rem; width: 0; min-width: 0; color: var(--md-default-fg-color); font: inherit; font-size: .89rem;
 }
 .ms-input::placeholder { color: var(--ms-subtle); opacity: 1; }
-#manual-search .ms-input:focus { outline: none; }
+.ms-panel .ms-input:focus { outline: none; }
 .ms-input::-webkit-search-cancel-button { display: none; }
 .ms-close {
   display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: .3rem;
@@ -79,8 +79,8 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .ms-close:hover { background: var(--ms-rule); color: var(--md-default-fg-color); }
 .ms-clear { padding: .35rem .15rem; color: var(--ms-green); font-size: .7rem; }
 .ms-clear:hover { text-decoration: underline; }
-#manual-search button, .ms-archive select { cursor: pointer; font-family: inherit; }
-#manual-search :is(a,button,select):focus-visible { outline: 2px solid var(--ms-green); outline-offset: 2px; }
+.ms-panel button, .ms-archive select { cursor: pointer; font-family: inherit; }
+.ms-panel :is(a,button,select):focus-visible { outline: 2px solid var(--ms-green); outline-offset: 2px; }
 .ms-tools, .ms-products, .ms-starter, .ms-archive, .ms-links, .ms-info, .ms-links a {
   display: flex; align-items: center; flex-wrap: wrap;
 }
@@ -100,12 +100,12 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   padding: .22rem .2rem; background: var(--md-default-bg-color); border: none;
 }
 .ms-starter { margin-top: .63rem; font-size: .71rem; color: var(--ms-subtle); gap: .21rem .7rem; }
-.ms-sample, #manual-search .ms-links a { color: var(--ms-green); padding: .1rem 0; }
+.ms-sample, .ms-panel .ms-links a { color: var(--ms-green); padding: .1rem 0; }
 .ms-sample:hover, .ms-links a:hover { text-decoration: underline; }
 .ms-results { margin-top: .45rem; }
 .ms-status { color: var(--ms-subtle); padding: .35rem 0 .65rem; font-size: .72rem; }
 .ms-status button { margin-left: .5em; }
-#manual-search .ms-hit {
+.ms-panel .ms-hit {
   display: block; position: relative; border-top: 1px solid var(--ms-rule); padding: .92rem 2rem .92rem 0;
   color: var(--md-default-fg-color); overflow-wrap: anywhere; text-decoration: none;
 }
@@ -117,7 +117,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .ms-title { font-size: .96rem; font-weight: 700; margin: .19rem 0 .1rem; letter-spacing: -.012em; }
 .ms-copy { font-size: .76rem; color: var(--ms-subtle); max-width: 93ch; }
 .ms-copy:empty { display: none; }
-#manual-search mark { border-radius: .1rem; background: var(--ms-tint); color: var(--ms-green); }
+.ms-panel mark { border-radius: .1rem; background: var(--ms-tint); color: var(--ms-green); }
 .ms-hit > svg { position: absolute; top: 1.15rem; right: .35rem; color: var(--ms-subtle); }
 .ms-hit:hover .ms-title, .ms-hit:hover > svg { color: var(--ms-green); }
 .ms-more {
@@ -125,7 +125,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   margin: .6rem auto 1rem; padding: .4rem 1rem; font-size: .72rem;
 }
 .ms-answer { padding: .92rem 1rem; background: var(--ms-tint); border-radius: .48rem; margin-bottom: .85rem; overflow-wrap: anywhere; }
-#manual-search .ms-answer code { background: transparent; font-size: .65rem; color: var(--ms-subtle); }
+.ms-panel .ms-answer code { background: transparent; font-size: .65rem; color: var(--ms-subtle); }
 .ms-links { gap: .37rem 1rem; margin-top: .4rem; font-size: .71rem; font-weight: 700; }
 .ms-links a { gap: .24rem; }
 @media (max-width: 720px) {
@@ -137,7 +137,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .ms-header span, .ms-key { display: none; }
   .ms-header svg { width: 1.15rem; height: 1.15rem; }
   .ms-dialog { margin-top: min(2vh, .6rem); }
-  #manual-search { max-height: 94vh; max-height: 94dvh; }
+  .ms-panel { max-height: 94vh; max-height: 94dvh; }
   .ms-body { padding: .65rem .7rem; }
   .ms-bar { padding: 0 .22rem 0 .7rem; gap: .45rem; }
   .ms-input { height: 2.5rem; font-size: max(16px, .82rem); }
@@ -145,7 +145,7 @@ html:has(.ms-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .ms-starter { gap: .1rem .5rem; }
   .ms-parent { border: none; padding: 0; }
   .ms-title { font-size: .86rem; }
-  #manual-search .ms-hit { padding-right: 1.15rem; }
+  .ms-panel .ms-hit { padding-right: 1.15rem; }
   .ms-hit > svg { right: 0; }
   .ms-answer { padding: .8rem; }
 }
