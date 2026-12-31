@@ -34,6 +34,20 @@ Find setup instructions, commands and troubleshooting guides for our robots, gri
 
     [:octicons-arrow-right-24: Assembly manual in 3D](https://docs.source-robotics.com/assembly/par6/)
 
+-   ![RAFT force-feedback teleoperation arm](assets/products/raft.webp){ .product-photo }
+
+    **RAFT** <small class="product-updated"><!-- updated: RAFT-teleoperation-arm --></small>
+
+    ---
+
+    The open-source teleoperation arm with force feedback, in beta: a scaled-down PAR6 on seven serial servos,
+    run by an ESP32 on one PoE cable, with its own web GUI. The build guide, the parts list and the firmware
+    are on GitHub.
+
+    [:octicons-arrow-right-24: RAFT on GitHub](https://github.com/Source-Robotics/RAFT-teleoperation-arm)
+
+    [:octicons-arrow-right-24: Assembly manual in 3D](https://docs.source-robotics.com/assembly/raft/)
+
 </div>
 
 ## Grippers
