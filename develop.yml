@@ -237,3 +237,11 @@ groups:
         links:
           Code: https://github.com/Source-Robotics/CANvas-adapter
           Buy: https://source-robotics.com/products/canvas-usb-to-can-adapter
+      - name: CAD2Manual
+        icon: material/rotate-3d-variant
+        text: "Turns a SolidWorks assembly or a STEP file into step-by-step 3D assembly instructions for the browser, a video and a printable PDF. Our 3D assembly manuals are made with it."
+        for: [par6, msg, ssg48]
+        status: beta
+        links:
+          Code: https://github.com/Source-Robotics/CAD2Manual
+          Manuals: https://docs.source-robotics.com/assembly/
