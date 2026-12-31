@@ -152,6 +152,7 @@ groups:
         status: beta
         links:
           Code: https://github.com/Source-Robotics/RAFT-teleoperation-arm
+          Assembly manual: https://docs.source-robotics.com/assembly/raft/
       - name: SpaceMouse
         icon: material/rotate-orbit
         text: Jogging a robot with a 3Dconnexion SpaceMouse.

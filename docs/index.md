@@ -32,6 +32,8 @@ Find setup instructions, commands and troubleshooting guides for our robots, gri
 
     :material-clock-outline: Coming soon
 
+    [:octicons-arrow-right-24: Assembly manual in 3D](https://docs.source-robotics.com/assembly/par6/)
+
 </div>
 
 ## Grippers
