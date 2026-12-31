@@ -49,6 +49,8 @@ Find setup instructions, commands and troubleshooting guides for our robots, gri
 
     [:octicons-arrow-right-24: MSG documentation](https://docs.source-robotics.com/MSG-gripper-docs/)
 
+    [:octicons-arrow-right-24: Assembly manual in 3D](https://docs.source-robotics.com/assembly/msg/)
+
 -   ![SSG-48 adaptive electric gripper](assets/products/ssg48.webp){ .product-photo }
 
     **SSG-48 gripper** <small class="product-updated"><!-- updated: SSG48-gripper-docs --></small>
@@ -59,6 +61,8 @@ Find setup instructions, commands and troubleshooting guides for our robots, gri
     feedback, a 3D configurator to try the fingers and the colours.
 
     [:octicons-arrow-right-24: SSG-48 documentation](https://docs.source-robotics.com/SSG48-gripper-docs/)
+
+    [:octicons-arrow-right-24: Assembly manual in 3D](https://docs.source-robotics.com/assembly/ssg-48/)
 
 </div>
 
@@ -87,6 +91,21 @@ Find setup instructions, commands and troubleshooting guides for our robots, gri
     and firmware and practically the same commands and tools.
 
     [:octicons-arrow-right-24: Spectral Micro documentation](https://docs.source-robotics.com/Spectral-BLDC-docs/)
+
+</div>
+
+## Assembly manuals
+
+<div class="grid cards" markdown>
+
+-   :material-rotate-3d-variant:{ .lg .middle } **Assembly manuals in 3D**
+
+    ---
+
+    Build the arms and grippers step by step: turn the model, play each step and tick off the parts, in the
+    browser on a computer or a phone.
+
+    [:octicons-arrow-right-24: All assembly manuals](https://docs.source-robotics.com/assembly/)
 
 </div>
 
